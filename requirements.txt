@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+Pillow
+matplotlib
+scipy
+scikit-learn
+scikit-image
+tqdm
+pandas
+openpyxl
+git+https://github.com/openai/CLIP.git
